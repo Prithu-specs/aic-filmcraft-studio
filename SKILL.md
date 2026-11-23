@@ -88,6 +88,16 @@ Build coverage for the edit, not merely attractive images: establish geography; 
 
 ## 6. Preflight and generate with control
 
+### Approved-reference attachment verification gate
+
+Before every image or video generation, read the active approved script and the exact scene/shot packet. Build a visible-subject checklist from that beat: characters, location, story props, and required set dressing/furniture. Include all script-required details—such as the approved desk/table, umbrella, chair, machine, food, or other placement—without inventing unapproved additions. If the script and approved canon conflict, stop and resolve it before prompting.
+
+For each checklist item, find and attach the exact approved Element from the active project, individually. Verify both the Element identity and its actual image/content; a matching name, a prompt mention, or an unrelated account/gallery item is not proof. Confirm the selected reference chips in the composer against the checklist immediately before submission. Include the accepted outgoing frame from the preceding part/shot whenever the script packet requires a continuity handoff. Do not silently substitute a candidate, rejected, superseded, or merely similar asset.
+
+Use a second-pass attachment audit before submission when an independent reviewer or agent is available. The reviewer compares the active beat and approved canon to the actual attached references and confirms each required character, location, prop, and set-dressing item; this is a completeness check, not generation approval. If any required Element, approval state, or continuity frame is missing or uncertain, stop and report the exact gap. Never submit a partially verified bundle.
+
+Record the exact Element IDs and the attachment audit result in the generation ledger. After generation, compare the image to the same checklist—including character identity/count, wardrobe, furniture and prop shape/placement, location geometry, and action direction—before marking it approved or using it downstream.
+
 Before each attempt, verify the current tool, model, duration, aspect ratio, reference method, seed/settings where available, safety/rights fit, remaining budget, input assets, output destination, and the specific acceptance test. Spend first on the defining or riskiest shot at a reduced test scale when possible.
 
 Record attempt ID, source prompt/settings, canon and asset versions, tool/model, inputs, cost or credit estimate, output location, result, decision, defect, and next action. Preserve rejected attempts as evidence rather than losing the reason a method failed.
