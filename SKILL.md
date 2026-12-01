@@ -88,6 +88,21 @@ Build coverage for the edit, not merely attractive images: establish geography; 
 
 ## 6. Preflight and generate with control
 
+### Exact-audio, safety, and moderation stop check
+
+The approved source dialogue must be visibly attached to a provider input that supports exact dialogue timing/lip sync before a paid sync-sensitive render. The dialogue file being present in a folder, an upload toast, prompt text, or a generic audio toggle does not prove it is attached to this job. If the selected route cannot accept the source audio, stop before spend; use only a separately approved edit/sync path.
+
+For the user's LIONKEY film, place this exact bold project-specific line at the beginning and end of every image/video prompt:
+**Family-friendly stylised 3D animated feature still for viewers of every age. NO NUDITY OR SEXUAL CONTENT. NO HUMANS. This is an animated movie.**
+
+[approved scene prompt and timed action go here]
+
+**Family-friendly stylised 3D animated feature still for viewers of every age. NO NUDITY OR SEXUAL CONTENT. NO HUMANS. This is an animated movie.**
+
+Keep it verbatim at both prompt boundaries. It is a content/safety description, not a way to bypass provider moderation. The “NO HUMANS” constraint is specific to this film unless another project explicitly requests it.
+
+At final preflight, compare the active beat against the actual attached reference/audio chips, confirm file IDs and timestamps, read back the full prompt including first/last line, and verify model/settings/output count/displayed cost/authorized attempts. If any required attachment or setting is unverified, do not submit. If a provider blocks a prompt, record its state and refund result; no automatic retry, filter-evasion wording, or extra spend without fresh explicit approval.
+
 ### Approved-reference attachment verification gate
 
 Before every image or video generation, read the active approved script and the exact scene/shot packet. Build a visible-subject checklist from that beat: characters, location, story props, and required set dressing/furniture. Include all script-required details—such as the approved desk/table, umbrella, chair, machine, food, or other placement—without inventing unapproved additions. If the script and approved canon conflict, stop and resolve it before prompting.
