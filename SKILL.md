@@ -119,6 +119,17 @@ For repair, issue a targeted request: preserve these locked details; correct thi
 
 ## 8. Edit, sound, finish, deliver, archive
 
+## Audio asset delivery and generation indexing — mandatory
+
+Before handing dialogue, music, ambience, or SFX to a video tool, create one authoritative manifest with one row per source file: stable asset ID, scene, cue/type, character or purpose, exact filename, local source path, exact destination folder, and upload status. Keep the manifest, mixing note, and README/index in a clearly named project audio bundle. A ZIP is a convenience backup; it does not replace uploading the original files into the scene folders when the service supports individual files.
+
+Upload each original file to the matching scene and type folder (Dialogue, Music, or Music and Sound/SFX). Check the destination folder after each batch and mark a row `uploaded` only when the exact filename is visibly present there. Record `pending`, `failed`, or `misfiled` honestly; do not infer success from a click, a queued upload, a ZIP, or a prior claim. Reconcile filename/count differences and remove accidental duplicate or wrong-scene copies only after confirming the correct copy exists.
+
+Before each video generation, read the active script beat and select only its approved visual assets plus the exact dialogue, music, ambience, and SFX cues listed for that time range. Show or record the complete selected-asset inventory, filename, scene folder, timing, and approval state. Confirm that every required item is selected in the composer; an uploaded file is not automatically an attached generation reference. Stop if a required file, approved frame, or attachment proof is missing. Never substitute a similarly named file or invent a cue.
+
+Immediately before submission, verify scene/beat, selected references and audio files, count, filenames, model, resolution, aspect ratio, duration, and displayed cost. After upload or generation, inspect the resulting folder/job state and update the manifest and ledger with observable evidence. Do not report completion until that verification is done.
+
+
 Edit as a second writing pass. Build the strongest causal order; remove repetition; use reaction, silence, sound bridges, and shot duration to shape meaning. Lock picture before final mix and finishing unless a documented change reopens it.
 
 Plan sound deliberately: dialogue/voice, ambience, Foley, designed effects, music, silence, transitions, and mix priorities. Music must support the scene turn rather than announce emotion too early. Confirm all voice and music rights before release.
